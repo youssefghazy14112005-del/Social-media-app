@@ -1,6 +1,42 @@
 # Social Media App API
 
-TypeScript and Express API backed by MongoDB. Redis stores authentication sessions and verification codes. Signed-in users can manage profiles and posts, follow accounts, comment, and read a personalized feed.
+> Backend portfolio project | Node.js · TypeScript · Express · MongoDB · Redis
+
+A REST API for a social networking application, currently in development. It brings together account management, authentication, social interactions and notifications in a modular backend.
+
+## Features
+
+- Authentication with JWT access and refresh tokens, email verification and Google sign-in.
+- User profiles, following relationships and personalized, cursor-paginated feeds.
+- Post creation and management, threaded comments and replies.
+- Login and interaction notifications, with optional Firebase push delivery.
+- Request validation, structured error handling and integration tests.
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| Runtime and language | Node.js, TypeScript |
+| API | Express.js, Zod |
+| Data and sessions | MongoDB, Mongoose, Redis |
+| Authentication | JWT, bcrypt, Google Auth |
+| Messaging | Nodemailer, Firebase Admin |
+| Development | npm, Postman, Git |
+
+## Project structure
+
+- `src/modules/` — authentication, user, post, comment and notification modules.
+- `src/DB/` — database connection and models.
+- `src/common/` — repositories, shared services and security utilities.
+- `src/middleware/` — authentication, validation, response and error middleware.
+- `test/` — HTTP integration tests.
+- `Social_Media_App.postman_collection.json` — API request collection.
+
+## Developer
+
+**Youssef Mohamed Ghazy** — Computer Science student and entry-level Node.js backend developer.
+
+[GitHub](https://github.com/youssefghazy14112005-del) · [LinkedIn](https://www.linkedin.com/in/youssef-mohamed-b5250a398/)
 
 ## Run locally
 
